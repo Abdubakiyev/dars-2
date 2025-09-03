@@ -26,9 +26,12 @@ export default function Contact() {
             <button className="bg-black text-white px-4 py-2 rounded-md">
               Examify
             </button>
-            <button className="bg-blue-600 text-white px-4 py-2 rounded-md">
-              Kirish
-            </button>
+            <Link
+              to="/verification"
+              className="bg-blue-600 text-white px-4 py-2 rounded-md inline-block text-center hover:bg-blue-700 transition"
+            >
+            Kirish
+            </Link>
           </div>
         </div>
       </header>
